@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthLens | Health Care Insights</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="all.css">
+    <style>
+        *{
+            font-family:'Poppins',sans-serif;
+            scroll-behavior:smooth;
+        }
+        body{
+            background:#f8fcfc;
+        }
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-teal-600 shadow-2xl">
+  <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <!-- Logo Section -->
+    <div class="flex items-center gap-3">
+      <h1 class="text-2xl font-bold text-white tracking-wide">HealthLens</h1>
+      <span class="bg-white/20 text-white text-[12px] font-semibold px-3 py-1 rounded-full backdrop-blur-sm">
+        Health Analytics
+      </span>
+    </div>
+    <!-- Navigation Links -->
+    <ul class="hidden md:flex items-center gap-8 text-white font-medium text-[15px]">
+      <li><a href="#" class="hover:text-teal-200 transition-colors duration-300">Home</a></li>
+      <li><a href="#" class="hover:text-teal-200 transition-colors duration-300">Services</a></li>
+      <li><a href="#" class="hover:text-teal-200 transition-colors duration-300">Our Work</a></li>
+      <li><a href="#" class="hover:text-teal-200 transition-colors duration-300">Our Team</a></li>
+      <li><a href="#" class="hover:text-teal-200 transition-colors duration-300">Contact Us</a></li>
+    </ul>
+    <!-- Action Button-->
+    <div class="hidden md:block">
+        <a href="#request" class="inline-flex items-center justify-center px-7 py-2.5 bg-white text-[#062426] font-black text-sm rounded-xl transition-all duration-200 focus:outline-none hover:bg-cyan-300 hover:text-white hover:shadow-[0_18px_20px_-10px_rgba(34,211,238,0.95)]">
+  Request Demo
+</a>
+      </a>
+    </div>
+  </nav>
+</header>
+<!-- HERO SECTION -->
+<section class="bg-slate-100 min-h-[calc(100vh-80px)] flex items-start pt-24 pb-20 px-4 md:px-8 lg:px-8">
+  <div class="max-w-full w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+    <div class="space-y-8 max-w-xl">
+       <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-800 leading-tight">
+        We Turn <span class="text-teal-600">Health Data</span> into <span class="text-teal-600">Live-Saving</span> <span class="text-slate-900">Insights</span>
+      </h2>
+      <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+        We help hospitals, clinics, and care networks convert raw health data into clear, actionable insights.
+      </p>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-4 pt-2 text-sm md:text-base">
+        <div class="flex items-center gap-2 text-slate-700 font-medium whitespace-nowrap">
+          <span class="flex items-center justify-center w-5 h-5 bg-teal-100 text-teal-600 rounded-full text-xs">✓</span>
+          <span>12+ Years Experience</span>
+        </div>
+        <div class="flex items-center gap-2 text-slate-700 font-medium whitespace-nowrap">
+          <span class="flex items-center justify-center w-5 h-5 bg-teal-100 text-teal-600 rounded-full text-xs">✓</span>
+          <span>+500 Clients</span>
+        </div>
+        <div class="flex items-center gap-2 text-slate-700 font-medium whitespace-nowrap">
+          <span class="flex items-center justify-center w-5 h-5 bg-teal-100 text-teal-600 rounded-full text-xs">✓</span>
+          <span>Prodessional Team</span>
+        </div>
+      </div>
+       <div class="flex flex-wrap items-center gap-4 pt-2">
+    <a href="#" class="bg-teal-600 text-white w-60 py-4 rounded-xl shadow-md hover:bg-teal-700 transition-all duration-300 text-lg tracking-wide flex items-center justify-center text-center hover:shadow-[0_18px_20px_-5px_rgba(34,211,238,0.65)]">
+    Start Your Journey
+</a>
+  </a>
+  <a href="#" class="flex items-center justify-center text-center gap-2 text-slate-700 hover:text-teal-700 hover:bg-teal-50 font-semibold w-60 py-3 border-2 border-slate-300 hover:border-3px hover:border-teal-700 rounded-xl transition-all duration-300 text-lg">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+      <path d="M8 5v14l11-7z"/>
+    </svg>
+    Watch the Video
+  </a>
+</div>
+    </div>
+    <!-- Right Column: Image Container -->
+    <div class="relative w-full max-w-md mx-auto md:max-w-none">
+      <div class="w-full aspect-[16/10] rounded-3xl shadow-xl overflow-hidden bg-slate-200">
+        <img src="/images/WhatsApp Image 2026-07-12 at 1.12.32 PM.jpeg" 
+             alt="Healthcare Analytics" 
+             class="w-full h-full object-cover" />
+      </div>
+      <!-- Floating Badge -->
+      <div class="absolute -bottom-4 -left-4 bg-white shadow-xl rounded-2xl p-4 flex items-center gap-3 border border-slate-100 z-10">
+        <div class="p-2.5 bg-teal-50 text-teal-600 rounded-full">
+          <i class="fas fa-users text-teal-600 text-xl"></i>
+        </div>
+        <div>
+          <p class="text-xs font-semibold text-slate-400">Happy Clients</p>
+          <p class="text-xl font-bold text-slate-800">+500</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- SERVICES SECTION -->
+<section class="bg-slate-50 py-24 px-4 md:px-8 lg:px-12">
+  <div class="max-w-7xl mx-auto">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-cyan-800 tracking-tight">
+        Our Core Insight Services
+      </h2>
+      <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+        We offer a comprehensive range of health data solutions to support better care.
+      </p>
+      <div class="w-16 h-1 bg-cyan-800 mx-auto rounded-full mt-2"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+      <div class="group bg-white border border-slate-200 rounded-3xl p-8 flex flex-col items-start text-left space-y-6 hover:border-cyan-500 hover:shadow-xl hover:shadow-cyan-500/20 hover:-translate-y-1 transition-all duration-300">
+        <div class="p-4 bg-cyan-50 text-cyan-500 group-hover:bg-cyan-500 group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-300">
+          <i class="fa-solid fa-chart-line text-2xl w-6 h-6 flex items-center justify-center"></i>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900">Predictive Health Analytics</h3>
+        <p class="text-slate-500 text-sm leading-relaxed min-h-[60px]">
+          We utilize advanced AI-driven models to identify potential clinical risks early, helping medical teams intervene effectively before turning to emergencies.
+        </p>
+        <!-- Features List -->
+        <ul class="space-y-3 pt-2 text-sm text-slate-600 font-medium w-full">
+          <li class="flex items-center gap-2"><span class="text-cyan-500 font-bold">✓</span> Risk Scoring</li>
+          <li class="flex items-center gap-2"><span class="text-cyan-500 font-bold">✓</span> Early Detection</li>
+          <li class="flex items-center gap-2"><span class="text-cyan-500 font-bold">✓</span> Trend Forecasting</li>
+        </ul>
+      </div>
+      <div class="group bg-white border border-slate-200 rounded-3xl p-8 flex flex-col items-start text-left space-y-6 hover:border-pink-600 hover:shadow-xl hover:shadow-pink-600/20 hover:-translate-y-1 transition-all duration-300">
+        <div class="p-4 bg-pink-50 text-pink-500 group-hover:bg-pink-500 group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-300">
+          <i class="fa-solid fa-users text-2xl w-6 h-6 flex items-center justify-center"></i>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900">Population Health Insights</h3>
+        <p class="text-slate-500 text-sm leading-relaxed min-h-[60px]">
+          Our platform analyzes comprehensive community-level data patterns to discover hidden demographic trends, empowering organizations to make smarter decisions.
+        </p>
+        <ul class="space-y-3 pt-2 text-sm text-slate-600 font-medium w-full">
+          <li class="flex items-center gap-2"><span class="text-pink-600 font-bold">✓</span> Demographic Analysis</li>
+          <li class="flex items-center gap-2"><span class="text-pink-600 font-bold">✓</span> Outcome Tracking</li>
+          <li class="flex items-center gap-2"><span class="text-pink-600 font-bold">✓</span> Policy Insights</li>
+        </ul>
+      </div>
+      <div class="group bg-white border border-slate-200 rounded-3xl p-8 flex flex-col items-start text-left space-y-6 hover:border-indigo-500 hover:shadow-xl hover:shadow-indigo-500/20 hover:-translate-y-1 transition-all duration-300">
+        <div class="p-4 bg-indigo-50 text-indigo-500 group-hover:bg-indigo-500 group-hover:text-white rounded-2xl flex items-center justify-center transition-all duration-300">
+          <i class="fa-solid fa-link text-2xl w-6 h-6 flex items-center justify-center"></i>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900">Clinical Dashboards</h3>
+        <p class="text-slate-500 text-sm leading-relaxed min-h-[60px]">
+          We seamlessly integrate hospital databases and private provider systems into beautiful, highly interactive real-time visual platforms for effortless daily data monitoring.
+        </p>
+        <ul class="space-y-3 pt-2 text-sm text-slate-600 font-medium w-full">
+          <li class="flex items-center gap-2"><span class="text-indigo-500 font-bold">✓</span> EHR Integration</li>
+          <li class="flex items-center gap-2"><span class="text-indigo-500 font-bold">✓</span> Real-Time Sync</li>
+          <li class="flex items-center gap-2"><span class="text-indigo-500 font-bold">✓</span> Secure Data Flow</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="relative py-20 bg-gradient-to-r from-slate-900 via-teal-950 to-cyan-700 text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-25 pointer-events-none">
+    <div class="absolute -left-16 -top-16 w-96 h-96 rounded-full bg-teal-800 blur-3xl opacity-40"></div>
+    <div class="absolute -right-10 -bottom-10 w-[30rem] h-[30rem] rounded-full bg-cyan-400 blur-3xl opacity-30"></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 md:px-8 lg:px-12 relative z-10">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="space-y-1">
+        <h3 class="text-3xl md:text-4xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-cyan-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">+500</h3>
+        <p class="text-cyan-200/90 text-xs md:text-sm font-semibold tracking-wide uppercase">Partner Hospitals</p>
+      </div>
+      <div class="space-y-1">
+        <h3 class="text-3xl md:text-4xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-cyan-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">+9000</h3>
+        <p class="text-cyan-200/90 text-xs md:text-sm font-semibold tracking-wide uppercase">AI Insights Generated</p>
+      </div>
+      <div class="space-y-1">
+        <h3 class="text-3xl md:text-4xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-cyan-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">+1500</h3>
+        <p class="text-cyan-200/90 text-xs md:text-sm font-semibold tracking-wide uppercase">Patients Monitored</p>
+      </div>
+      <div class="space-y-1">
+        <h3 class="text-3xl md:text-4xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-cyan-100 drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">+10</h3>
+        <p class="text-cyan-200/90 text-xs md:text-sm font-semibold tracking-wide uppercase">Years in Health Tech</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-black text-slate-800 mb-2 tracking-tight">Our Creative Team</h2>
+    <p class="text-slate-500 text-sm md:text-base mb-16 max-w-xl mx-auto font-medium">
+      An elite group of the best digital healthcare and data analytics experts.
+    </p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <div class="group bg-white rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm hover:shadow-[0_20px_40px_rgba(13,148,136,0.25)] transition-all duration-300 cursor-pointer">
+        <div class="relative w-full aspect-[4/4] bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-700 flex items-center justify-center overflow-hidden">
+          <i class="fa-solid fa-user text-white/40 text-7xl transition-transform duration-500 group-hover:scale-105"></i>
+          <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            <a href="#" class="w-9 h-9 bg-white text-[#1877F2] rounded-full flex items-center justify-center shadow hover:bg-sky-100 transition-all duration-200"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-9 h-9 bg-white text-[#1877F2] rounded-full flex items-center justify-center shadow hover:bg-sky-100 transition-all duration-200"><i class="fa-brands fa-twitter"></i>
+            <a href="#" class="w-9 h-9 bg-white text-[#0A66C2] rounded-full flex items-center justify-center shadow hover:bg-sky-100 transition-all duration-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center bg-white flex flex-col justify-between min-h-[160px]">
+          <div>
+            <h4 class="text-base font-bold text-slate-800">Ahmed Mohamed</h4>
+            <p class="text-sky-600 text-xs font-semibold uppercase tracking-wider mt-1 mb-3">Health Data Director</p>
+          </div>
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Supervises clinical data integration and ensures high privacy standards across infrastructure.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm hover:shadow-[0_20px_40px_rgba(13,148,136,0.25)] transition-all duration-300 cursor-pointer">
+        <div class="relative w-full aspect-[4/4] bg-gradient-to-br from-fuchsia-500 via-purple-600 to-indigo-800 flex items-center justify-center overflow-hidden">
+          <i class="fa-solid fa-user text-white/40 text-7xl transition-transform duration-500 group-hover:scale-105"></i>
+          <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            <a href="#" class="w-9 h-9 bg-white text-purple-600 rounded-full flex items-center justify-center shadow hover:bg-purple-200 transition-all duration-200"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-9 h-9 bg-white text-purple-600 rounded-full flex items-center justify-center shadow hover:bg-purple-200 transition-all duration-200"><i class="fa-brands fa-twitter"></i>
+            <a href="#" class="w-9 h-9 bg-white text-purple-600 rounded-full flex items-center justify-center shadow hover:bg-purple-200 transition-all duration-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center bg-white flex flex-col justify-between min-h-[160px]">
+          <div>
+            <h4 class="text-base font-bold text-slate-800">Sara Ahmed</h4>
+            <p class="text-purple-600 text-xs font-semibold uppercase tracking-wider mt-1 mb-3">Medical AI Specialist</p>
+          </div>
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Develops advanced predictive machine learning models to forecast clinical risks early.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm hover:shadow-[0_20px_40px_rgba(13,148,136,0.25)] transition-all duration-300 cursor-pointer">
+        <div class="relative w-full aspect-[4/4] bg-gradient-to-br from-teal-400 via-emerald-500 to-cyan-700 flex items-center justify-center overflow-hidden">
+          <i class="fa-solid fa-user text-white/40 text-7xl transition-transform duration-500 group-hover:scale-105"></i>
+          <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            <a href="#" class="w-9 h-9 bg-white text-teal-500 rounded-full flex items-center justify-center shadow hover:bg-teal-100 transition-all duration-200"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-9 h-9 bg-white text-teal-500 rounded-full flex items-center justify-center shadow hover:bg-teal-100 transition-all duration-200"><i class="fa-brands fa-twitter"></i>
+            <a href="#" class="w-9 h-9 bg-white text-teal-500 rounded-full flex items-center justify-center shadow hover:bg-teal-100 transition-all duration-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center bg-white flex flex-col justify-between min-h-[160px]">
+          <div>
+            <h4 class="text-base font-bold text-slate-800">Mohamed Ali</h4>
+            <p class="text-teal-600 text-xs font-semibold uppercase tracking-wider mt-1 mb-3">Platform Engineer</p>
+          </div>
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Builds highly responsive real-time clinical dashboards for hospital management.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm hover:shadow-[0_20px_40px_rgba(13,148,136,0.25)] transition-all duration-300 cursor-pointer">
+        <div class="relative w-full aspect-[4/4] bg-gradient-to-br from-amber-400 via-orange-500 to-red-600 flex items-center justify-center overflow-hidden">
+          <i class="fa-solid fa-user text-white/40 text-7xl transition-transform duration-500 group-hover:scale-105"></i>
+          <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            <a href="#" class="w-9 h-9 bg-white text-amber-600 rounded-full flex items-center justify-center shadow hover:bg-amber-100 transition-all duration-200"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-9 h-9 bg-white text-amber-600 rounded-full flex items-center justify-center shadow hover:bg-amber-100 transition-all duration-200"><i class="fa-brands fa-twitter"></i>
+            <a href="#" class="w-9 h-9 bg-white text-amber-600 rounded-full flex items-center justify-center shadow hover:bg-amber-100 transition-all duration-200"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center bg-white flex flex-col justify-between min-h-[160px]">
+          <div>
+            <h4 class="text-base font-bold text-slate-800">Laila Hassan</h4>
+            <p class="text-amber-600 text-xs font-semibold uppercase tracking-wider mt-1 mb-3">Bioinformatics Analyst</p>
+          </div>
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Analyzes population health patterns and updates complex demographic databases.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="py-20 bg-[#062426] text-white">
+  <div class="max-w-6xl mx-auto px-4 md:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+      <div class="lg:col-span-6 bg-[#0c3639] p-8 rounded-3xl border border-teal-800/40 shadow-2xl flex flex-col justify-between max-w-xl mx-auto w-full">
+        <div>
+          <h3 class="text-2xl font-bold text-white mb-6 tracking-tight">Contact Us</h3>
+          <form class="space-y-5">
+  <div class="relative">
+    <input 
+      type="text" 
+      placeholder="Full Name" 
+      class="w-full px-5 py-3.5 bg-[#12474b] border-2 border-[#195a5f] rounded-xl text-white placeholder-teal-300/50 text-sm focus:outline-none focus:border-4 focus:border-cyan-500 "
+    />
+  </div>
+  <div class="relative">
+    <input 
+      type="email" 
+      placeholder="Email Address" 
+      class="w-full px-5 py-3.5 bg-[#12474b] border-2 border-[#195a5f] rounded-xl text-white placeholder-teal-300/50 text-sm focus:outline-none focus:border-4 focus:border-cyan-500"
+    />
+  </div>
+  <div class="relative">
+    <textarea 
+      rows="5" 
+      placeholder="Your message..." 
+      class="w-full px-5 py-3.5 bg-[#12474b] border-2 border-[#195a5f] rounded-xl text-white placeholder-teal-300/50 text-sm focus:outline-none focus:border-4 focus:border-cyan-500"
+    ></textarea>
+  </div>
+  <button 
+    type="submit" 
+    class="w-full py-3.5 px-6 bg-gradient-to-r from-teal-400 to-cyan-500 hover:from-teal-500 hover:to-cyan-600 text-[#062426] font-black text-sm rounded-xl shadow-md shadow-cyan-950/50 hover:shadow-lg hover:cyan-400/30  focus:outline-none focus:ring-2 focus:ring-cyan-400/40"
+  >
+    Send Message
+  </button>
+</form>
+        </div>
+      </div>
+      <div class="lg:col-span-6 flex flex-col justify-between space-y-8">
+        <div class="space-y-6 lg:pl-6">
+          <h3 class="text-2xl font-bold text-white tracking-tight">Contact Information</h3>
+          <div class="space-y-5">
+            <div class="flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                <i class="fa-solid fa-location-dot text-base"></i>
+              </div>
+              <div>
+                <p class="text-[11px] text-teal-300/60 font-semibold uppercase tracking-wider">Address</p>
+                <p class="text-sm font-bold text-slate-100">Cairo, Egypt</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                <i class="fa-solid fa-phone text-base"></i>
+              </div>
+              <div>
+                <p class="text-[11px] text-teal-300/60 font-semibold uppercase tracking-wider">Phone</p>
+                <p class="text-sm font-bold text-slate-100">+20 123 456 7890</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-11 h-11 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                <i class="fa-solid fa-envelope text-base"></i>
+              </div>
+              <div>
+                <p class="text-[11px] text-teal-300/60 font-semibold uppercase tracking-wider">Email</p>
+                <p class="text-sm font-bold text-slate-100">info@digitalpro.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+<div class="relative overflow-hidden group bg-gradient-to-br from-[#0c3639] via-[#144f50] to-[#1c6b60] hover:from-[#12474b] hover:via-[#1c696e] hover:to-[#258288] border border-teal-700/60 rounded-3xl p-8 flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 h-44 shadow-2xl w-full">
+  <div class="absolute -right-10 -bottom-10 w-28 h-28 bg-cyan-400/10 rounded-full blur-2xl group-hover:scale-150 transition-all duration-500"></div>
+  <div class="flex items-center justify-center gap-3 mb-2">
+    <i class="fa-solid fa-map-location-dot text-cyan-400 text-3xl"></i>
+    <span class="text-lg font-black text-white transition-colors group-hover:text-cyan-300 tracking-wide">Site Map</span>
+  </div>
+  <p class="text-xs text-teal-300/70 font-medium">Click to view our site's framework</p>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER SECTION WITH CLEAR BORDER AND GRAY ICONS -->
+<footer class="bg-[#062426] text-gray-400 border-t-2 border-teal-900/80 py-6">
+  <div class="max-w-6xl mx-auto px-4 md:px-6 lg:px-8">
+    <div class="flex flex-col items-center justify-between gap-4 md:flex-row">
+      <div class="text-sm font-medium text-gray-400">
+        &copy; 2024 DigitalPro. All rights reserved.
+      </div>
+      <div class="flex items-center space-x-6">
+        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+          <i class="fab fa-facebook-f text-base"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+          <i class="fab fa-twitter text-base"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+          <i class="fab fa-linkedin-in text-base"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">
+          <i class="fab fa-instagram text-base"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
